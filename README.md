@@ -2,6 +2,8 @@
 
 Dynamic barista staffing optimization in a stochastic coffee shop simulation using tabular **Q-Learning** (off-policy) and **SARSA** (on-policy), built on a custom **Gymnasium** environment.
 
+📄 **[Read the Full Technical Report (PDF)](report/report.pdf)**
+
 ---
 
 ## Overview
@@ -62,7 +64,8 @@ All policies were evaluated on 500 held-out test days (`seeds 101–105`, 100 da
 ├── tuning.py                # Sequential hyperparameter sweeps (gamma, alpha, episode budget)
 ├── evaluate.py              # Statistical evaluation across 500 independent test days
 ├── plots.py                 # Generates learning curves, policy heatmaps, and single-day traces
-└── results/                 # Saved Q-tables (.npz), tuning logs (.csv), and figures (.png)
+├── results/                 # Saved Q-tables (.npz), tuning logs (.csv), and figures (.png)
+└── report/                  # LaTeX source and compiled technical report (report.pdf)
 ```
 
 ---
@@ -72,6 +75,9 @@ All policies were evaluated on 500 held-out test days (`seeds 101–105`, 100 da
 Requires **Python 3.10+**.
 
 ```bash
+git clone https://github.com/George3235/coffee-shop-staffing-rl.git
+cd coffee-shop-staffing-rl
+
 python -m venv coffee_shop
 
 # Windows
